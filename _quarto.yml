@@ -28,8 +28,8 @@ project:
 website:
   title: The Five Galaxies
   description: Five galaxies. Three million light-years of contested space. One crumbling network holding it together.
-  site-url: https://zeruhur.icu/the_five_galaxies/
-  repo-url: https://github.com/zeruhur/the_five_galaxies
+  site-url: https://loreseed.zotiquestgames.com/the_five_galaxies/
+  repo-url: https://github.com/loreseed-workshop/the_five_galaxies
   repo-actions:
   - issue
   navbar:
@@ -48,7 +48,7 @@ website:
       href: index.html#about
     right:
     - icon: github
-      href: https://github.com/zeruhur/the_five_galaxies
+      href: https://github.com/loreseed-workshop/the_five_galaxies
     logo: assets/mark.png
   sidebar:
     style: docked
